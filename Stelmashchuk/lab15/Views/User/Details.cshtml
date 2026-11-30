@@ -1,0 +1,20 @@
+@model Lab15Mvc.Models.User
+
+@{
+    ViewData["Title"] = "Дані користувача";
+}
+
+<h2>Профіль користувача</h2>
+
+<dl class="row">
+    <dt class="col-sm-2">ID</dt>
+    <dd class="col-sm-10">@Model.Id</dd>
+    <dt class="col-sm-2">Логін</dt>
+    <dd class="col-sm-10">@Model.Username</dd>
+    <dt class="col-sm-2">Email</dt>
+    <dd class="col-sm-10">@Model.Email</dd>
+    <dt class="col-sm-2">Роль</dt>
+    <dd class="col-sm-10">@Model.Role</dd>
+</dl>
+
+<a asp-controller="Home" asp-action="Index" class="btn btn-secondary">На головну</a>

@@ -1,0 +1,15 @@
+/Users/pavlo/cs/csharp/Repository_KNIT43/Stelmashchuk/lab 7/bin/Debug/net8.0/lab7
+/Users/pavlo/cs/csharp/Repository_KNIT43/Stelmashchuk/lab 7/bin/Debug/net8.0/lab7.deps.json
+/Users/pavlo/cs/csharp/Repository_KNIT43/Stelmashchuk/lab 7/bin/Debug/net8.0/lab7.runtimeconfig.json
+/Users/pavlo/cs/csharp/Repository_KNIT43/Stelmashchuk/lab 7/bin/Debug/net8.0/lab7.dll
+/Users/pavlo/cs/csharp/Repository_KNIT43/Stelmashchuk/lab 7/bin/Debug/net8.0/lab7.pdb
+/Users/pavlo/cs/csharp/Repository_KNIT43/Stelmashchuk/lab 7/obj/Debug/net8.0/lab7.GeneratedMSBuildEditorConfig.editorconfig
+/Users/pavlo/cs/csharp/Repository_KNIT43/Stelmashchuk/lab 7/obj/Debug/net8.0/lab7.AssemblyInfoInputs.cache
+/Users/pavlo/cs/csharp/Repository_KNIT43/Stelmashchuk/lab 7/obj/Debug/net8.0/lab7.AssemblyInfo.cs
+/Users/pavlo/cs/csharp/Repository_KNIT43/Stelmashchuk/lab 7/obj/Debug/net8.0/lab7.csproj.CoreCompileInputs.cache
+/Users/pavlo/cs/csharp/Repository_KNIT43/Stelmashchuk/lab 7/obj/Debug/net8.0/lab7.sourcelink.json
+/Users/pavlo/cs/csharp/Repository_KNIT43/Stelmashchuk/lab 7/obj/Debug/net8.0/lab7.dll
+/Users/pavlo/cs/csharp/Repository_KNIT43/Stelmashchuk/lab 7/obj/Debug/net8.0/refint/lab7.dll
+/Users/pavlo/cs/csharp/Repository_KNIT43/Stelmashchuk/lab 7/obj/Debug/net8.0/lab7.pdb
+/Users/pavlo/cs/csharp/Repository_KNIT43/Stelmashchuk/lab 7/obj/Debug/net8.0/lab7.genruntimeconfig.cache
+/Users/pavlo/cs/csharp/Repository_KNIT43/Stelmashchuk/lab 7/obj/Debug/net8.0/ref/lab7.dll

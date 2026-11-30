@@ -1,0 +1,144 @@
+{
+  "format": 1,
+  "restore": {
+    "/Users/pavlo/cs/csharp/Repository_KNIT43/Stelmashchuk/lab 9/lab9.csproj": {}
+  },
+  "projects": {
+    "/Users/pavlo/cs/csharp/Repository_KNIT43/Stelmashchuk/lab 6/FiguresHierarchy.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/Users/pavlo/cs/csharp/Repository_KNIT43/Stelmashchuk/lab 6/FiguresHierarchy.csproj",
+        "projectName": "FiguresHierarchy",
+        "projectPath": "/Users/pavlo/cs/csharp/Repository_KNIT43/Stelmashchuk/lab 6/FiguresHierarchy.csproj",
+        "packagesPath": "/Users/pavlo/.nuget/packages/",
+        "outputPath": "/Users/pavlo/cs/csharp/Repository_KNIT43/Stelmashchuk/lab 6/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/Users/pavlo/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        }
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/Users/pavlo/.dotnet/sdk/8.0.427/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "/Users/pavlo/cs/csharp/Repository_KNIT43/Stelmashchuk/lab 9/lab9.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/Users/pavlo/cs/csharp/Repository_KNIT43/Stelmashchuk/lab 9/lab9.csproj",
+        "projectName": "lab9",
+        "projectPath": "/Users/pavlo/cs/csharp/Repository_KNIT43/Stelmashchuk/lab 9/lab9.csproj",
+        "packagesPath": "/Users/pavlo/.nuget/packages/",
+        "outputPath": "/Users/pavlo/cs/csharp/Repository_KNIT43/Stelmashchuk/lab 9/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/Users/pavlo/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "/Users/pavlo/cs/csharp/Repository_KNIT43/Stelmashchuk/lab 6/FiguresHierarchy.csproj": {
+                "projectPath": "/Users/pavlo/cs/csharp/Repository_KNIT43/Stelmashchuk/lab 6/FiguresHierarchy.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        }
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "Microsoft.NET.Test.Sdk": {
+              "target": "Package",
+              "version": "[17.11.1, )"
+            },
+            "xunit": {
+              "target": "Package",
+              "version": "[2.9.2, )"
+            },
+            "xunit.runner.visualstudio": {
+              "include": "Runtime, Build, Native, ContentFiles, Analyzers, BuildTransitive",
+              "suppressParent": "All",
+              "target": "Package",
+              "version": "[2.8.2, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/Users/pavlo/.dotnet/sdk/8.0.427/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    }
+  }
+}

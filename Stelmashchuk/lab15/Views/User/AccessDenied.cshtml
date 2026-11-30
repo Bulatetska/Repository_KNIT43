@@ -1,0 +1,10 @@
+@{
+    ViewData["Title"] = "Доступ заборонено";
+}
+
+<div class="alert alert-danger">
+    <h4>Доступ заборонено!</h4>
+    <p>У вас недостатньо прав для перегляду цієї сторінки (потрібна роль Admin).</p>
+</div>
+
+<a asp-controller="Home" asp-action="Index" class="btn btn-primary">На головну</a>

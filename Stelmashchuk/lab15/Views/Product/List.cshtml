@@ -1,0 +1,45 @@
+@model List<Lab15Mvc.Models.Product>
+
+@{
+    ViewData["Title"] = "Список продуктів";
+}
+
+<h2>Список продуктів</h2>
+
+@if (ViewBag.ShowAll == true)
+{
+    <p class="text-muted">Показано всі продукти (прихований параметр маршруту <code>showAll = true</code>).</p>
+}
+
+<p>
+    <a asp-action="Create" class="btn btn-primary">Додати продукт</a>
+</p>
+
+<table class="table table-bordered table-striped">
+    <thead>
+        <tr>
+            <th>ID</th>
+            <th>Назва</th>
+            <th>Категорія</th>
+            <th>Ціна (грн)</th>
+            <th>Опис</th>
+            <th>Дії</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var item in Model)
+        {
+            <tr>
+                <td>@item.Id</td>
+                <td>@item.Name</td>
+                <td>@item.Category</td>
+                <td>@item.Price</td>
+                <td>@item.Description</td>
+                <td>
+                    <a asp-action="Edit" asp-route-id="@item.Id" class="btn btn-sm btn-warning">Редагувати</a>
+                    <a asp-action="Delete" asp-route-id="@item.Id" class="btn btn-sm btn-danger">Видалити</a>
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>

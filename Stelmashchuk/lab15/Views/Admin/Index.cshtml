@@ -1,0 +1,68 @@
+@{
+    ViewData["Title"] = "Адмін-панель";
+    var users = ViewBag.Users as List<Lab15Mvc.Models.User> ?? new List<Lab15Mvc.Models.User>();
+    var products = ViewBag.Products as List<Lab15Mvc.Models.Product> ?? new List<Lab15Mvc.Models.Product>();
+}
+
+<h2>Панель адміністратора</h2>
+
+<h4 class="mt-4">Управління користувачами</h4>
+<table class="table table-bordered table-sm">
+    <thead>
+        <tr>
+            <th>ID</th>
+            <th>Логін</th>
+            <th>Email</th>
+            <th>Роль</th>
+            <th>Дії</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var u in users)
+        {
+            <tr>
+                <td>@u.Id</td>
+                <td>@u.Username</td>
+                <td>@u.Email</td>
+                <td>@u.Role</td>
+                <td>
+                    <a asp-controller="User" asp-action="Details" asp-route-id="@u.Id" class="btn btn-sm btn-info text-white">Деталі</a>
+                    <form asp-action="ToggleRole" asp-route-id="@u.Id" method="post" class="d-inline">
+                        <button type="submit" class="btn btn-sm btn-warning">Змінити роль</button>
+                    </form>
+                    <form asp-action="DeleteUser" asp-route-id="@u.Id" method="post" class="d-inline">
+                        <button type="submit" class="btn btn-sm btn-danger">Видалити</button>
+                    </form>
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>
+
+<h4 class="mt-4">Управління продуктами</h4>
+<table class="table table-bordered table-sm">
+    <thead>
+        <tr>
+            <th>ID</th>
+            <th>Назва</th>
+            <th>Ціна</th>
+            <th>Дії</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var p in products)
+        {
+            <tr>
+                <td>@p.Id</td>
+                <td>@p.Name</td>
+                <td>@p.Price грн</td>
+                <td>
+                    <a asp-controller="Product" asp-action="Edit" asp-route-id="@p.Id" class="btn btn-sm btn-warning">Редагувати</a>
+                    <form asp-action="DeleteProduct" asp-route-id="@p.Id" method="post" class="d-inline">
+                        <button type="submit" class="btn btn-sm btn-danger">Видалити</button>
+                    </form>
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>

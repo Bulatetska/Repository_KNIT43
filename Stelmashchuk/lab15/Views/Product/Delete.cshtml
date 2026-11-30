@@ -1,0 +1,28 @@
+@model Lab15Mvc.Models.Product
+
+@{
+    ViewData["Title"] = "Видалення продукту";
+}
+
+<h2>Підтвердження видалення</h2>
+
+<div class="alert alert-danger">
+    Ви впевнені, що хочете видалити продукт <strong>@Model.Name</strong>?
+</div>
+
+<dl class="row">
+    <dt class="col-sm-2">ID</dt>
+    <dd class="col-sm-10">@Model.Id</dd>
+    <dt class="col-sm-2">Назва</dt>
+    <dd class="col-sm-10">@Model.Name</dd>
+    <dt class="col-sm-2">Ціна</dt>
+    <dd class="col-sm-10">@Model.Price грн</dd>
+    <dt class="col-sm-2">Опис</dt>
+    <dd class="col-sm-10">@Model.Description</dd>
+</dl>
+
+<form asp-action="Delete" method="post">
+    <input type="hidden" asp-for="Id" />
+    <button type="submit" class="btn btn-danger">Так, видалити</button>
+    <a asp-action="List" class="btn btn-secondary">Скасувати</a>
+</form>

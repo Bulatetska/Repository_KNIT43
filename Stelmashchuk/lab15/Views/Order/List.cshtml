@@ -1,0 +1,40 @@
+@model List<Lab15Mvc.Models.Order>
+
+@{
+    ViewData["Title"] = "Список замовлень";
+}
+
+<h2>Список замовлень</h2>
+
+@if (TempData["Message"] != null)
+{
+    <div class="alert alert-success">@TempData["Message"]</div>
+}
+
+<p>
+    <a asp-action="PlaceOrder" class="btn btn-success">Нове замовлення</a>
+</p>
+
+<table class="table table-bordered">
+    <thead>
+        <tr>
+            <th>ID</th>
+            <th>Продукт</th>
+            <th>Замовник</th>
+            <th>Кількість</th>
+            <th>Дата</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var order in Model)
+        {
+            <tr>
+                <td>@order.Id</td>
+                <td>@(order.Product?.Name ?? "Невідомо")</td>
+                <td>@order.CustomerName</td>
+                <td>@order.Quantity</td>
+                <td>@order.OrderDate.ToString("dd.MM.yyyy HH:mm")</td>
+            </tr>
+        }
+    </tbody>
+</table>

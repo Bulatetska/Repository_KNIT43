@@ -1,0 +1,35 @@
+@model Lab15Mvc.Models.Order
+
+@{
+    ViewData["Title"] = "Оформлення замовлення";
+    var products = ViewBag.Products as List<Lab15Mvc.Models.Product> ?? new List<Lab15Mvc.Models.Product>();
+}
+
+<h2>Оформлення нового замовлення</h2>
+<p class="text-muted">Джерело запиту (прихований параметр маршруту): <code>@ViewBag.Source</code></p>
+
+<form asp-action="PlaceOrder" method="post" class="w-50">
+    <div class="mb-3">
+        <label asp-for="ProductId" class="form-label">Продукт</label>
+        <select asp-for="ProductId" class="form-select">
+            <option value="">-- Оберіть продукт --</option>
+            @foreach (var p in products)
+            {
+                <option value="@p.Id">@p.Name (@p.Price грн)</option>
+            }
+        </select>
+        <span asp-validation-for="ProductId" class="text-danger"></span>
+    </div>
+    <div class="mb-3">
+        <label asp-for="CustomerName" class="form-label">Ім'я замовника</label>
+        <input asp-for="CustomerName" class="form-control" />
+        <span asp-validation-for="CustomerName" class="text-danger"></span>
+    </div>
+    <div class="mb-3">
+        <label asp-for="Quantity" class="form-label">Кількість</label>
+        <input asp-for="Quantity" type="number" class="form-control" min="1" max="100" />
+        <span asp-validation-for="Quantity" class="text-danger"></span>
+    </div>
+    <button type="submit" class="btn btn-success">Замовити</button>
+    <a asp-action="List" class="btn btn-secondary">Список замовлень</a>
+</form>

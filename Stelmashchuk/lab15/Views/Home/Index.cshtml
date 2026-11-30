@@ -1,0 +1,43 @@
+@{
+    ViewData["Title"] = "Головна";
+}
+
+<div class="text-center mb-4">
+    <h1 class="display-5">Магазин Lab15 (ASP.NET Core MVC)</h1>
+    <p class="lead">Навчальний проект з контролерами, маршрутизацією, фільтрами та БД SQLite.</p>
+</div>
+
+<div class="row g-3">
+    <div class="col-md-4">
+        <div class="card h-100">
+            <div class="card-body">
+                <h5 class="card-title">Продукти</h5>
+                <p class="card-text">Перегляд, додавання, редагування та видалення продуктів.</p>
+                <a asp-controller="Product" asp-action="List" class="btn btn-primary">Список продуктів</a>
+                <a asp-controller="Product" asp-action="Create" class="btn btn-outline-primary">Додати</a>
+            </div>
+        </div>
+    </div>
+
+    <div class="col-md-4">
+        <div class="card h-100">
+            <div class="card-body">
+                <h5 class="card-title">Замовлення</h5>
+                <p class="card-text">Оформлення нового замовлення та перегляд списку замовлень.</p>
+                <a asp-controller="Order" asp-action="PlaceOrder" class="btn btn-success">Оформити замовлення</a>
+                <a asp-controller="Order" asp-action="List" class="btn btn-outline-success">Всі замовлення</a>
+            </div>
+        </div>
+    </div>
+
+    <div class="col-md-4">
+        <div class="card h-100">
+            <div class="card-body">
+                <h5 class="card-title">Користувачі та Адмінка</h5>
+                <p class="card-text">Реєстрація, профіль користувача та панель адміністратора.</p>
+                <a asp-controller="User" asp-action="Create" class="btn btn-info text-white">Створити користувача</a>
+                <a asp-controller="Admin" asp-action="Index" class="btn btn-warning">Адмін-панель</a>
+            </div>
+        </div>
+    </div>
+</div>

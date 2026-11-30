@@ -1,0 +1,15 @@
+/Users/pavlo/cs/csharp/Repository_KNIT43/Stelmashchuk/lab 6/bin/Debug/net8.0/FiguresHierarchy
+/Users/pavlo/cs/csharp/Repository_KNIT43/Stelmashchuk/lab 6/bin/Debug/net8.0/FiguresHierarchy.deps.json
+/Users/pavlo/cs/csharp/Repository_KNIT43/Stelmashchuk/lab 6/bin/Debug/net8.0/FiguresHierarchy.runtimeconfig.json
+/Users/pavlo/cs/csharp/Repository_KNIT43/Stelmashchuk/lab 6/bin/Debug/net8.0/FiguresHierarchy.dll
+/Users/pavlo/cs/csharp/Repository_KNIT43/Stelmashchuk/lab 6/bin/Debug/net8.0/FiguresHierarchy.pdb
+/Users/pavlo/cs/csharp/Repository_KNIT43/Stelmashchuk/lab 6/obj/Debug/net8.0/FiguresHierarchy.GeneratedMSBuildEditorConfig.editorconfig
+/Users/pavlo/cs/csharp/Repository_KNIT43/Stelmashchuk/lab 6/obj/Debug/net8.0/FiguresHierarchy.AssemblyInfoInputs.cache
+/Users/pavlo/cs/csharp/Repository_KNIT43/Stelmashchuk/lab 6/obj/Debug/net8.0/FiguresHierarchy.AssemblyInfo.cs
+/Users/pavlo/cs/csharp/Repository_KNIT43/Stelmashchuk/lab 6/obj/Debug/net8.0/FiguresHierarchy.csproj.CoreCompileInputs.cache
+/Users/pavlo/cs/csharp/Repository_KNIT43/Stelmashchuk/lab 6/obj/Debug/net8.0/FiguresHierarchy.sourcelink.json
+/Users/pavlo/cs/csharp/Repository_KNIT43/Stelmashchuk/lab 6/obj/Debug/net8.0/FiguresHierarchy.dll
+/Users/pavlo/cs/csharp/Repository_KNIT43/Stelmashchuk/lab 6/obj/Debug/net8.0/refint/FiguresHierarchy.dll
+/Users/pavlo/cs/csharp/Repository_KNIT43/Stelmashchuk/lab 6/obj/Debug/net8.0/FiguresHierarchy.pdb
+/Users/pavlo/cs/csharp/Repository_KNIT43/Stelmashchuk/lab 6/obj/Debug/net8.0/FiguresHierarchy.genruntimeconfig.cache
+/Users/pavlo/cs/csharp/Repository_KNIT43/Stelmashchuk/lab 6/obj/Debug/net8.0/ref/FiguresHierarchy.dll

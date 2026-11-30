@@ -1,0 +1,28 @@
+@{
+    ViewData["Title"] = "Вхід";
+}
+
+<h2>Вхід на сайт</h2>
+
+@if (ViewBag.Error != null)
+{
+    <div class="alert alert-danger">@ViewBag.Error</div>
+}
+
+<div class="alert alert-info">
+    <strong>Тестові акаунти:</strong><br />
+    Адмін: логін <code>admin</code>, пароль <code>1234</code><br />
+    Користувач: логін <code>student</code>, пароль <code>1234</code>
+</div>
+
+<form asp-action="Login" method="post" class="w-50">
+    <div class="mb-3">
+        <label class="form-label">Логін</label>
+        <input type="text" name="username" class="form-control" required />
+    </div>
+    <div class="mb-3">
+        <label class="form-label">Пароль</label>
+        <input type="password" name="password" class="form-control" required />
+    </div>
+    <button type="submit" class="btn btn-primary">Увійти</button>
+</form>

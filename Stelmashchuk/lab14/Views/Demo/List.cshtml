@@ -1,0 +1,20 @@
+@model List<string>
+@{
+    ViewData["Title"] = "Список країн";
+}
+
+<h2>Список країн</h2>
+
+@if (Model != null && Model.Count > 0)
+{
+    <ul>
+        @foreach (var country in Model)
+        {
+            <li>@country</li>
+        }
+    </ul>
+}
+else
+{
+    <p>Список порожній.</p>
+}
