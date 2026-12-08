@@ -1,16 +1,10 @@
 ﻿using System;
-using System.Collections.Generic;
 using System.ComponentModel;
-using System.Linq;
 using System.Runtime.CompilerServices;
-using System.Text;
-using System.Threading.Tasks;
-using System.Windows.Input;
-
 
 namespace HelloApp.Model
 {
-    public class HelloName
+    public class HelloName : INotifyPropertyChanged
     {
         private string? name;
         private string? namePlusHello;
@@ -20,9 +14,13 @@ namespace HelloApp.Model
             get { return name; }
             set
             {
+                if (name == value)
+                {
+                    return;
+                }
+
                 name = value;
-                namePlusHello = $"Hello, {value}!";
-                OnPropertyChanged("Name");
+                NamePlusHello = $"Привіт, {value}!";
                 OnPropertyChanged("NamePlusHello");
             }
         }
@@ -30,18 +28,25 @@ namespace HelloApp.Model
         public string? NamePlusHello
         {
             get { return namePlusHello; }
-            set
+            private set
             {
+                if (namePlusHello == value)
+                {
+                    return;
+                }
+
                 namePlusHello = value;
-                OnPropertyChanged("NamePlusHello");
             }
         }
 
         public event PropertyChangedEventHandler? PropertyChanged;
-        public void OnPropertyChanged([CallerMemberName] string prop = "")
+
+        public void OnPropertyChanged(
+            [CallerMemberName] string? propertyName = null)
         {
-            if (PropertyChanged != null)
-                PropertyChanged(this, new PropertyChangedEventArgs(prop));
+            PropertyChanged?.Invoke(
+                this,
+                new PropertyChangedEventArgs(propertyName));
         }
     }
 }

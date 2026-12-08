@@ -9,22 +9,6 @@ namespace HelloApp.ViewModel
     public class ApplicationViewModel : INotifyPropertyChanged
     {
         private HelloName? newName;
-        public ObservableCollection<HelloName> Names { get; set; }
-
-        private RelayCommand? addCommand;
-        public RelayCommand AddCommand
-        {
-            get
-            {
-                return addCommand ??
-                (addCommand = new RelayCommand(obj =>
-                {
-                    HelloName newName = new HelloName();
-                    Names.Insert(0, newName);
-                    NewName = newName;
-                }));
-            }
-        }
         public HelloName? NewName
         {
             get { return newName; }
@@ -34,9 +18,22 @@ namespace HelloApp.ViewModel
                 OnPropertyChanged("NewName");
             }
         }
+
+        private RelayCommand? addCommand;
+        public RelayCommand AddCommand
+        {
+            get
+            {
+                return addCommand ??
+                (addCommand = new RelayCommand(obj =>
+                {
+                }));
+            }
+        }
+       
         public ApplicationViewModel()
         {
-            Names = new ObservableCollection<HelloName>();
+            NewName = new HelloName();
         }
         public event PropertyChangedEventHandler? PropertyChanged;
         public void OnPropertyChanged([CallerMemberName] string prop = "")

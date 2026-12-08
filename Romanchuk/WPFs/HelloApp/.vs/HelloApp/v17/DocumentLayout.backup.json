@@ -7,24 +7,24 @@
       "RelativeMoniker": "D:0:0:{BD0E3880-58BE-4BFA-9DD5-39C86D6B5603}|HelloApp\\HelloApp.csproj|solutionrelative:helloapp\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{BD0E3880-58BE-4BFA-9DD5-39C86D6B5603}|HelloApp\\HelloApp.csproj|c:\\users\\home\\documents\\github\\repository_knit43\\romanchuk\\wpfs\\helloapp\\helloapp\\model\\helloname.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{BD0E3880-58BE-4BFA-9DD5-39C86D6B5603}|HelloApp\\HelloApp.csproj|solutionrelative:helloapp\\model\\helloname.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{BD0E3880-58BE-4BFA-9DD5-39C86D6B5603}|HelloApp\\HelloApp.csproj|c:\\users\\home\\documents\\github\\repository_knit43\\romanchuk\\wpfs\\helloapp\\helloapp\\viewmodel\\commands.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{BD0E3880-58BE-4BFA-9DD5-39C86D6B5603}|HelloApp\\HelloApp.csproj|solutionrelative:helloapp\\viewmodel\\commands.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{BD0E3880-58BE-4BFA-9DD5-39C86D6B5603}|HelloApp\\HelloApp.csproj|c:\\users\\home\\documents\\github\\repository_knit43\\romanchuk\\wpfs\\helloapp\\helloapp\\viewmodel\\applicationviewmodelbase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{BD0E3880-58BE-4BFA-9DD5-39C86D6B5603}|HelloApp\\HelloApp.csproj|solutionrelative:helloapp\\viewmodel\\applicationviewmodelbase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{BD0E3880-58BE-4BFA-9DD5-39C86D6B5603}|HelloApp\\HelloApp.csproj|c:\\users\\home\\documents\\github\\repository_knit43\\romanchuk\\wpfs\\helloapp\\helloapp\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BD0E3880-58BE-4BFA-9DD5-39C86D6B5603}|HelloApp\\HelloApp.csproj|solutionrelative:helloapp\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{BD0E3880-58BE-4BFA-9DD5-39C86D6B5603}|HelloApp\\HelloApp.csproj|c:\\users\\home\\documents\\github\\repository_knit43\\romanchuk\\wpfs\\helloapp\\helloapp\\viewmodel\\applicationviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{BD0E3880-58BE-4BFA-9DD5-39C86D6B5603}|HelloApp\\HelloApp.csproj|solutionrelative:helloapp\\viewmodel\\applicationviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{BD0E3880-58BE-4BFA-9DD5-39C86D6B5603}|HelloApp\\HelloApp.csproj|c:\\users\\home\\documents\\github\\repository_knit43\\romanchuk\\wpfs\\helloapp\\helloapp\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{BD0E3880-58BE-4BFA-9DD5-39C86D6B5603}|HelloApp\\HelloApp.csproj|solutionrelative:helloapp\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{BD0E3880-58BE-4BFA-9DD5-39C86D6B5603}|HelloApp\\HelloApp.csproj|c:\\users\\home\\documents\\github\\repository_knit43\\romanchuk\\wpfs\\helloapp\\helloapp\\model\\helloname.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BD0E3880-58BE-4BFA-9DD5-39C86D6B5603}|HelloApp\\HelloApp.csproj|solutionrelative:helloapp\\model\\helloname.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BD0E3880-58BE-4BFA-9DD5-39C86D6B5603}|HelloApp\\HelloApp.csproj|c:\\users\\home\\documents\\github\\repository_knit43\\romanchuk\\wpfs\\helloapp\\helloapp\\viewmodel\\applicationviewmodelbase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BD0E3880-58BE-4BFA-9DD5-39C86D6B5603}|HelloApp\\HelloApp.csproj|solutionrelative:helloapp\\viewmodel\\applicationviewmodelbase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BD0E3880-58BE-4BFA-9DD5-39C86D6B5603}|HelloApp\\HelloApp.csproj|c:\\users\\home\\documents\\github\\repository_knit43\\romanchuk\\wpfs\\helloapp\\helloapp\\viewmodel\\commands.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BD0E3880-58BE-4BFA-9DD5-39C86D6B5603}|HelloApp\\HelloApp.csproj|solutionrelative:helloapp\\viewmodel\\commands.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -38,20 +38,20 @@
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 4,
               "Title": "ApplicationViewModelBase.cs",
               "DocumentMoniker": "C:\\Users\\Home\\Documents\\GitHub\\Repository_KNIT43\\Romanchuk\\WPFs\\HelloApp\\HelloApp\\ViewModel\\ApplicationViewModelBase.cs",
               "RelativeDocumentMoniker": "HelloApp\\ViewModel\\ApplicationViewModelBase.cs",
               "ToolTip": "C:\\Users\\Home\\Documents\\GitHub\\Repository_KNIT43\\Romanchuk\\WPFs\\HelloApp\\HelloApp\\ViewModel\\ApplicationViewModelBase.cs",
               "RelativeToolTip": "HelloApp\\ViewModel\\ApplicationViewModelBase.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAABAAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-11-02T17:19:08.632Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 5,
               "Title": "Commands.cs",
               "DocumentMoniker": "C:\\Users\\Home\\Documents\\GitHub\\Repository_KNIT43\\Romanchuk\\WPFs\\HelloApp\\HelloApp\\ViewModel\\Commands.cs",
               "RelativeDocumentMoniker": "HelloApp\\ViewModel\\Commands.cs",
@@ -64,39 +64,39 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 3,
               "Title": "HelloName.cs",
               "DocumentMoniker": "C:\\Users\\Home\\Documents\\GitHub\\Repository_KNIT43\\Romanchuk\\WPFs\\HelloApp\\HelloApp\\Model\\HelloName.cs",
               "RelativeDocumentMoniker": "HelloApp\\Model\\HelloName.cs",
               "ToolTip": "C:\\Users\\Home\\Documents\\GitHub\\Repository_KNIT43\\Romanchuk\\WPFs\\HelloApp\\HelloApp\\Model\\HelloName.cs",
               "RelativeToolTip": "HelloApp\\Model\\HelloName.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAACMAAAAzAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAdAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-11-01T17:27:16.94Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 2,
               "Title": "ApplicationViewModel.cs",
               "DocumentMoniker": "C:\\Users\\Home\\Documents\\GitHub\\Repository_KNIT43\\Romanchuk\\WPFs\\HelloApp\\HelloApp\\ViewModel\\ApplicationViewModel.cs",
               "RelativeDocumentMoniker": "HelloApp\\ViewModel\\ApplicationViewModel.cs",
               "ToolTip": "C:\\Users\\Home\\Documents\\GitHub\\Repository_KNIT43\\Romanchuk\\WPFs\\HelloApp\\HelloApp\\ViewModel\\ApplicationViewModel.cs",
               "RelativeToolTip": "HelloApp\\ViewModel\\ApplicationViewModel.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAARAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-11-01T16:23:29.948Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 1,
               "Title": "MainWindow.xaml.cs",
               "DocumentMoniker": "C:\\Users\\Home\\Documents\\GitHub\\Repository_KNIT43\\Romanchuk\\WPFs\\HelloApp\\HelloApp\\MainWindow.xaml.cs",
               "RelativeDocumentMoniker": "HelloApp\\MainWindow.xaml.cs",
               "ToolTip": "C:\\Users\\Home\\Documents\\GitHub\\Repository_KNIT43\\Romanchuk\\WPFs\\HelloApp\\HelloApp\\MainWindow.xaml.cs",
               "RelativeToolTip": "HelloApp\\MainWindow.xaml.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAZAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAfAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-11-01T15:01:25.686Z",
               "EditorCaption": ""

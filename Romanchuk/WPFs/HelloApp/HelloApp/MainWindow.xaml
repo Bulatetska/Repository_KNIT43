@@ -16,8 +16,8 @@
             <RowDefinition></RowDefinition>
         </Grid.RowDefinitions>
         <TextBlock  x:Name="tblock1" Grid.Row="1" Width="100" Height="30">Введіть своє ім'я</TextBlock>
-        <TextBox x:Name="tbox1" Grid.Row="2" Width="100" Height="30" DataContext="{Binding NewName}" Text="{Binding Name, UpdateSourceTrigger=PropertyChanged}"/>
+        <TextBox x:Name="tbox1" Grid.Row="2" Width="100" Height="30" DataContext="{Binding NewName}" Text="{Binding Name}"/>
         <Button x:Name="button1" Grid.Row="3" Width="100" Height="30" Content="Підтвердити" Command="{Binding AddCommand}"/>
-        <TextBlock x:Name="tblock2" Grid.Row="4" Width="100" Height="30" DataContext="{Binding NewName}"  Text="{Binding NamePlusHello}"/>
+        <TextBlock x:Name="tblock2" Grid.Row="4" Width="100" Height="30" DataContext="{Binding NewName}" Text="{Binding NamePlusHello}"/>
     </Grid>
 </Window>
